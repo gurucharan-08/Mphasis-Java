@@ -1,0 +1,5 @@
+package com.mphasis.mysecondspringapp.config;
+
+public class EmailConfig {
+
+}

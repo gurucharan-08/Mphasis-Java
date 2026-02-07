@@ -1,0 +1,11 @@
+
+* {
+	margin:3px;
+	font-size:20px;
+	font-family:verdana;
+}
+table,tr,th,td {
+	border: 1px solid grey;
+	border-collapse: collapse;
+	width:800px;
+}

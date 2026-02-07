@@ -1,0 +1,11 @@
+package com.mphasis.myfirstspring.service;
+
+import org.springframework.stereotype.Component;
+
+@Component("movieBookingService")
+public class MovieBookingService {
+
+  public void bookTicket(int n) {
+	  System.out.println("Ticket booked..."+n);
+  }
+}

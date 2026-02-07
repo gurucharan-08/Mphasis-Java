@@ -1,0 +1,29 @@
+package com.mphasis.myfirstmvnpro;
+
+public class Department {
+	
+	private String did;
+	private String name;
+	
+	public Department(String did, String name) {
+		
+		this.did = did;
+		this.name = name;
+	}
+
+	public String getDid() {
+		return did;
+	}
+	public void setDid(String did) {
+		this.did = did;
+	}
+	public String getName() {
+		return name;
+	}
+	public void setName(String name) {
+		this.name = name;
+	}
+	
+	
+
+}

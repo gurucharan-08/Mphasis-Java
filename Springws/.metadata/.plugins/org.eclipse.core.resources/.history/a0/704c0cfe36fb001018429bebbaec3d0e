@@ -1,0 +1,18 @@
+package com.springaopapp.main;
+
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+
+import com.springaopapp.config.SpringConfig;
+import com.springaopapp.service.OrderService;
+
+public class MainApp {
+
+	public static void main(String[] args) {
+		AnnotationConfigApplicationContext container =
+				new AnnotationConfigApplicationContext(SpringConfig.class);
+		OrderService orderService= container.getBean("orderService",OrderService.class);
+		orderService.placeOrder();
+		container.close();
+		container.registerShutdownHook();
+	}
+}

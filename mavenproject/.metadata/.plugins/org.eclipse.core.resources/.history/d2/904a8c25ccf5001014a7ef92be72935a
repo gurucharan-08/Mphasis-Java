@@ -1,0 +1,29 @@
+package com.mphasis.myfirstmvnpro;
+
+public class Employee {
+
+		public String getEmpid() {
+		return empid;
+	}
+	public void setEmpid(String empid) {
+		this.empid = empid;
+	}
+	public String getName() {
+		return name;
+	}
+	public void setName(String name) {
+		this.name = name;
+	}
+	public Department getDepartment() {
+		return department;
+	}
+	public void setDepartment(Department department) {
+		this.department = department;
+	}
+		private String empid;
+		private String name;
+		private Department department;
+		public Employee() {
+			
+		}
+}

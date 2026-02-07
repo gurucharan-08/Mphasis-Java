@@ -1,0 +1,25 @@
+<html>
+<head>
+<link href="./style.css" rel="stylesheet">
+</head>
+<body>
+<div th:insert="menu" />
+<h3>Product Page</h3>
+<table>
+<tr><th>Code</th><th>Name</th><th>Price</th><th>Remove</th></tr>
+<tr th:each="p : ${products}">
+<td th:text="${p.code}"></td>
+<td th:text="${p.name}"></td>
+<td th:text="${p.price}"></td>
+<td>
+
+<form th:action="@{/delproduct}" method="post">
+    <input type="hidden" name="code" th:value="${p.code}" />
+    <button type="submit">X</button>
+</form>
+
+</td>
+</tr>
+</table>
+</body>
+</html>

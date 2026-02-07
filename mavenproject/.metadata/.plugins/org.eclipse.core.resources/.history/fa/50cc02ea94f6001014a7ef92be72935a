@@ -1,0 +1,9 @@
+package com.mphasis.myfirsthibernate.main;
+
+public class MainEmployee {
+
+	
+	public static void main(String[] args) {
+		
+	}
+}

@@ -1,0 +1,16 @@
+package com.mphasis.springaopapp.aspect;
+
+import java.time.LocalDateTime;
+
+public class LogAspect {
+	
+	public void logBefore() {
+		System.out.println("Log before....."+LocalDateTime.now());
+	}
+	
+	public void logAfter() {
+		System.out.println("Log After....."+LocalDateTime.now());
+	}
+
+
+}

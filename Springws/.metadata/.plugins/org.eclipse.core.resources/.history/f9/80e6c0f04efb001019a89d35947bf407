@@ -1,0 +1,36 @@
+package com.mphasis.springjdbcapp.service;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.mphasis.springjdbcapp.DAO.ContactDAO;
+import com.mphasis.springjdbcapp.model.Contact;
+
+@Service("contactService")
+public class ContactService {
+	@Autowired
+	private ContactDAO contactDAO;
+	
+	public List<Contact> getAll(){
+		return contactDAO.findAll();
+	}
+	
+	public Contact save(Contact c) {
+		return contactDAO.save(c);
+	}
+
+	public ContactDAO getContactDAO() {
+		return contactDAO;
+	}
+
+	public void setContactDAO(ContactDAO contactDAO) {
+		this.contactDAO = contactDAO;
+	}
+	
+	public Contact getById(String id) {
+		return contactDAO.findById(id);
+	}
+
+}

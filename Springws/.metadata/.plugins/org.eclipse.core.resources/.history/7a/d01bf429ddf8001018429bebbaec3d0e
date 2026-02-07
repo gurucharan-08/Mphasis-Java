@@ -1,0 +1,17 @@
+package com.mphasis.myfirstspring.main;
+
+import org.springframework.context.support.ClassPathXmlApplicationContext;
+
+public class MainJDBC {
+	
+	public static void main(String[] args) {
+		
+	
+	ClassPathXmlApplicationContext container = new ClassPathXmlApplicationContext("spring-config.xml");
+	
+	
+	container. close();
+	container.registerShutdownHook();
+	
+	}
+}

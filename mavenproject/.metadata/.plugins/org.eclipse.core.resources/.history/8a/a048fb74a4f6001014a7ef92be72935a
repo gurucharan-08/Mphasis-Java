@@ -1,0 +1,36 @@
+package com.mphasis.myfirsthibernate.main;
+
+import org.hibernate.Session;
+
+import com.mphasis.myfirsthibernate.DAO.EmployeeDAO;
+import com.mphasis.myfirsthibernate.model.Department;
+import com.mphasis.myfirsthibernate.model.Employee;
+
+
+public class MainEmployee {
+
+	
+	//save();
+		read();
+	
+	public static void main(String[] args) {
+		
+	}
+	
+	public MainEmployee() {
+		// TODO Auto-generated constructor stub
+	}
+	
+	
+	
+	public Employee save() {
+		
+		Department department= new Department("D1","Sales");
+		Employee e = new Employee("E1","Guru");
+		e.setDepartment(department);
+	    
+		EmployeeDAO employeeDAO= new EmployeeDAO();
+		Employee newemp= employeeDAO.save(e);
+		System.out.println(newemp.getId()+" Saved....");
+	}
+}

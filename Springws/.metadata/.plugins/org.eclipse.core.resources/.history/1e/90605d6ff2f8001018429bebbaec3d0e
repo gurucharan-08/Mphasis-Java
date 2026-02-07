@@ -1,0 +1,26 @@
+package com.mphasis.mysecondspringapp.config;
+
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.ComponentScan;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.context.annotation.Scope;
+
+import com.mphasis.mysecondspringapp.service.EmailService;
+import com.mphasis.mysecondspringapp.service.GreetService;
+
+@Configuration
+@ComponentScan(basePackages = {"com.mphasis.mysecondspringapp"})
+public class SpringConfig {
+@Bean("greetService")
+@Scope("singleton")
+public GreetService greetService() {
+	return new GreetService();
+}
+
+
+@Bean
+@Scope("singleton")
+public EmailService mailService() {
+	return new EmailService();
+}
+}

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring accessors="true" comment="Delete element from project &apos;customerconfig&apos;&#x0D;&#x0A;- Original project: &apos;customerconfig&apos;&#x0D;&#x0A;- Original element: &apos;AppTest.java&apos;" description="Delete element" element1="src/test/java/com/mphasis/customerconfig/AppTest.java" elements="0" flags="589830" id="org.eclipse.jdt.ui.delete" resources="1" stamp="1768906366372" subPackages="false" version="1.0"/>
+</session>

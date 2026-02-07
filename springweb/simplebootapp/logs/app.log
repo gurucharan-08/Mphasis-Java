@@ -1,0 +1,12 @@
+2026-02-02T09:26:38.047+05:30  INFO 30356 --- [simplebootapp] [main] c.m.s.SimplebootappApplicationTests      : Starting SimplebootappApplicationTests using Java 21.0.6 with PID 30356 (started by gurucharan.j in C:\Users\gurucharan.j\Desktop\springweb\simplebootapp)
+2026-02-02T09:26:38.054+05:30  INFO 30356 --- [simplebootapp] [main] c.m.s.SimplebootappApplicationTests      : No active profile set, falling back to 1 default profile: "default"
+2026-02-02T09:26:38.802+05:30  WARN 30356 --- [simplebootapp] [main] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-02-02T09:26:38.868+05:30  INFO 30356 --- [simplebootapp] [main] c.m.s.SimplebootappApplicationTests      : Started SimplebootappApplicationTests in 1.121 seconds (process running for 2.24)
+2026-02-02T09:26:38.872+05:30  INFO 30356 --- [simplebootapp] [main] c.m.s.service.GreetingService            : executing greet()
+2026-02-02T09:26:38.873+05:30  INFO 30356 --- [simplebootapp] [main] c.m.s.service.GreetingService            : HELLO MPHASIS! ,PUNE
+2026-02-02T09:26:38.873+05:30 ERROR 30356 --- [simplebootapp] [main] c.m.s.service.GreetingService            : Why did you make this error,  You are Unfit for this job, Go Die##
+2026-02-02T09:26:38.883+05:30  INFO 30356 --- [simplebootapp] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-02T09:26:39.334+05:30  INFO 30356 --- [simplebootapp] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4fea840f
+2026-02-02T09:26:39.336+05:30  INFO 30356 --- [simplebootapp] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-02T09:26:40.081+05:30  INFO 30356 --- [simplebootapp] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-02-02T09:26:40.091+05:30  INFO 30356 --- [simplebootapp] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

@@ -1,0 +1,5 @@
+package com.mphasis.springjdbcapp.config;
+
+public class SpringConfig {
+
+}

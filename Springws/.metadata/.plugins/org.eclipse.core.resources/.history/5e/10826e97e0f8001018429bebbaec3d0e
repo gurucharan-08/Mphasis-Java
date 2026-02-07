@@ -1,0 +1,5 @@
+package com.mphasis.myfirstspring.DAO;
+
+public class ContactsDAO {
+
+}

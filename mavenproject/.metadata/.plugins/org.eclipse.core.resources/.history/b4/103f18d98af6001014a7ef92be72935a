@@ -1,0 +1,25 @@
+package com.mphasis.myfirsthibernate.main;
+
+import org.hibernate.Session;
+import org.hibernate.SessionFactory;
+
+import com.mphasis.myfirsthibernate.DAO.StudentDAO;
+import com.mphasis.myfirsthibernate.model.Locker;
+import com.mphasis.myfirsthibernate.model.Student;
+import com.mphasis.myfirsthibernate.util.HibernateUtil;
+
+public class MainStudent {
+	
+	public static void main(String[] args) {
+		//save();
+		StudentDAO studentDAO= new StudentDAO();
+		Student s= studentDAO.findBy("S1");
+		System.out.println(s.getName());
+		
+	}
+	
+	
+	
+	
+
+}

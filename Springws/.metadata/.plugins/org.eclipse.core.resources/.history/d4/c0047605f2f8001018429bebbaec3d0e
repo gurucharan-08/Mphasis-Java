@@ -1,0 +1,5 @@
+package com.mphasis.mysecondspringapp.service;
+
+public class EmailService {
+
+}

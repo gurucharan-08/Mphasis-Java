@@ -1,0 +1,55 @@
+package com.mphasis.myfirsthibernate.main;
+
+import org.hibernate.SessionFactory;
+import org.hibernate.SharedSessionContract;
+
+import com.mphasis.myfirsthibernate.model.Product;
+import com.mphasis.myfirsthibernate.util.HibernateUtil;
+import org.hibernate.*;
+
+public class MainProduct {
+
+	
+	public static void main(String[] args) {
+		read();
+	}
+	
+	public static void save() {
+		SessionFactory sf = HibernateUtil.getSessionFactory();
+		Session session= sf.openSession();
+		session.beginTransaction();
+		
+		Product p=new Product("P2","keyboard",1200);
+		session.persist(p);
+		session.getTransaction().commit();
+		System.out.println(p.getCode()+" Records saved...");
+		HibernateUtil.shutdown();
+		
+	}
+	
+	public static void read() {
+		SessionFactory sf = HibernateUtil.getSessionFactory();
+		Session session= sf.openSession();
+		session.beginTransaction();
+		Product p= session.find(Product.class,"P2");
+		System.out.println(p.getCode()+","+p.getName()+","+p.getPrice());
+		session.getTransaction().commit();
+		
+		HibernateUtil.shutdown();
+		
+	}
+	
+	public static void delete() {
+		SessionFactory sf = HibernateUtil.getSessionFactory();
+		Session session= sf.openSession();
+		session.beginTransaction();
+		Product p= session.find(Product.class,"P1");
+		session.remove(p);
+		session.getTransaction().commit();
+		System.out.println(p.getCode()+"Records Removed....");
+		
+		
+		HibernateUtil.shutdown();
+		
+	}
+}

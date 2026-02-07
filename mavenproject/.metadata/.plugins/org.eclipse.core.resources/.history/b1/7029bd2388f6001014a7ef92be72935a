@@ -1,0 +1,36 @@
+package com.mphasis.myfirsthibernate.main;
+
+import org.hibernate.Session;
+import org.hibernate.SessionFactory;
+
+import com.mphasis.myfirsthibernate.model.Locker;
+import com.mphasis.myfirsthibernate.model.Student;
+import com.mphasis.myfirsthibernate.util.HibernateUtil;
+
+public class MainStudent {
+	
+	public static void main(String[] args) {
+		save();
+		
+	}
+	
+	
+	
+	public static void save() {
+		SessionFactory sf = HibernateUtil.getSessionFactory();
+		Session session= sf.openSession();
+		session.beginTransaction();
+		Locker locker=new Locker("L1","1st Floor");
+	
+		Student student=new Student("S1","Tom");
+		student.setLocker(locker);
+		//session.persist(locker);
+		session.persist(student);
+		session.getTransaction().commit();
+		System.out.println(student.getId()+" Records saved...");
+		session.close();
+		HibernateUtil.shutdown();
+		
+	}
+
+}

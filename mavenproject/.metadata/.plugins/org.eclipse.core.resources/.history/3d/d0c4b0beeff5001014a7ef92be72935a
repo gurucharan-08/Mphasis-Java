@@ -1,0 +1,5 @@
+package com.mphasis.myfirsthibernate.costomer;
+
+public class Customer {
+
+}

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:context="http://www.springframework.org/schema/context"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+		https://www.springframework.org/schema/beans/spring-beans.xsd
+		http://www.springframework.org/schema/context
+		http://www.springframework.org/schema/context/spring-context.xsd">
+		
+<context:component-scan base-package="com.mphasis.myfirstspring"/>
+	<bean id="greetService" class="com.mphasis.myfirstspring.service.GreetService"
+	init-method="init" destroy-method="destory" lazy-init="true">  
+		<!-- collaborators and configuration for this bean go here -->
+	</bean>
+
+	<bean id="emailConfig" class="com.mphasis.myfirstspring.service.EmailConfig">  
+	<constructor-arg value="192.168.11.2" />
+	<constructor-arg value="CR56FRT" />	
+	</bean>
+
+	<!-- more bean definitions go here -->
+	 <bean id="emailService" class="com.mphasis.myfirstspring.service.EmailService">  
+	 <property name="emailConfig" ref= "emailConfig" />
+	 </bean>
+	 
+	 <bean id="orderService" class="com.mphasis.myfirstspring.service.OrderService">  
+	 <property name="emailService" ref="emailService" />
+	 </bean>
+	 
+	  <bean id="product" class="com.mphasis.myfirstspring.model.Product" scope="singleton">  
+	 <property name="id" value="101"></property>
+	 <property name="name" value="Guru"></property>
+	  <property name="price" value="800"></property>
+	  <property name="colorvariants">
+	   <list>
+	   <value>Blue</value>
+	   <value>White</value>
+	   <value>Yellow</value>
+	   
+	   </list>
+	  </property>
+	 </bean>
+	
+	<bean id="dataSource" class="org.springframework.jdbc.datasource.DriverManagerDataSource">
+	<property name="driverClassName" value="com.mysql.cj.jdbc.Driver" />
+	<property name="url" value="jdbc:mysql://localhost:3306/springdb" />
+ 	<property name="username" value="root"/>
+ 	<property name="password" value="root@39"/>
+	</bean>
+	
+<bean id="jdbcTemplate" class="org.springframework.jdbc.core.JdbcTemplate">
+<property name="dataSource" ref="dataSource" />
+
+</bean>
+	 
+	 
+	 
+	 
+	 
+</beans>
+

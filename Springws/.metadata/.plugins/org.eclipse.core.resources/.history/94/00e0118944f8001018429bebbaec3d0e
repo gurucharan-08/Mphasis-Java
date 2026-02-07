@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+		https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<bean id="greetService" class="com.mphasis.myfirstspring.service.GreetService"
+	init-method="init" destroy-method="destory" lazy-init="true">  
+		<!-- collaborators and configuration for this bean go here -->
+	</bean>
+
+	<bean id="emailConfig" class="com.mphasis.myfirstspring.service.EmailConfig">  
+	<constructor-arg value="192.168.11.2" />
+	<constructor-arg value="CR56FRT" />	
+	</bean>
+
+	<!-- more bean definitions go here -->
+	 <bean id="emailService" class="com.mphasis.myfirstspring.service.EmailService">  
+	 <property name="emailConfig" ref= "emailConfig" />
+	 </bean>
+	 
+	 <bean id="orderService" class="com.mphasis.myfirstspring.service.OrderService">  
+	 <property name="emailService" ref="emailService" />
+	 </bean>
+	 
+	  <bean id="product" class="com.mphasis.myfirstspring.model.Product">  
+	 <property name="id" value="101"></property>
+	 <property name="name" value="Guru"></property>
+	  <property name="price" value="800"></property>
+	  <property name="colorvariants">
+	   <list>
+	   <value>Blue</value>
+	   <value>White</value>
+	   <value>Yellow</value>
+	   
+	   </list>
+	  </property>
+	 </bean>
+
+	 
+	 
+	 
+	 
+	 
+</beans>
+

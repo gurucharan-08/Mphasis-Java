@@ -1,0 +1,7 @@
+package com.mphasis.myfirstspring.service;
+
+public class MovieBookingService {
+  public void bookTicket(int n) {
+	  System.out.println("Ticket booked..."+n);
+}
+}

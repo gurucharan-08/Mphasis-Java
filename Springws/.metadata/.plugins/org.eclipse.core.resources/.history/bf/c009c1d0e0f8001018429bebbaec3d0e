@@ -1,0 +1,20 @@
+package com.mphasis.myfirstspring.DAO;
+
+import java.util.List;
+
+import org.springframework.jdbc.core.BeanPropertyRowMapper;
+import org.springframework.jdbc.core.JdbcTemplate;
+
+import com.mphasis.myfirstspring.model.Contact;
+
+public class ContactsDAO {
+
+
+	    public List<Contact> findAll() {
+	        String sql = "SELECT * FROM contacts ORDER BY id";
+	        return JdbcTemplate.query(sql, new BeanPropertyRowMapper<>(Contact.class));
+	    }
+
+	
+
+}

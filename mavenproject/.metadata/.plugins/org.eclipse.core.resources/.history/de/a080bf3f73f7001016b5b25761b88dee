@@ -1,0 +1,14 @@
+package com.mphasis.myfirsthibernate.main;
+
+import com.mphasis.myfirsthibernate.model.Participant;
+
+public class MainCourse {
+
+	
+	
+	
+	private static void save() {
+		Participant p1= new Participant("P1","Jhon");
+		Participant p2=new Participant("P2","Wick");
+	}
+}

@@ -1,0 +1,5 @@
+package com.mphasis.springaopapp.aspect;
+
+public @interface Aspect {
+
+}

@@ -1,0 +1,11 @@
+package com.mphasis.myfirsthibernate.model;
+
+
+
+public class Locker {
+	
+	private String id;
+	private String l;
+	
+
+}

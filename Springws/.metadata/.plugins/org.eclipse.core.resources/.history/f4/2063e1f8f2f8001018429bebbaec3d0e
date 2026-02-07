@@ -1,0 +1,8 @@
+package com.mphasis.mysecondspringapp.service;
+
+public class EmailService {
+	public String emailService() {
+		return "Welcome Gurucharan to Java based configuration";
+	}
+
+}

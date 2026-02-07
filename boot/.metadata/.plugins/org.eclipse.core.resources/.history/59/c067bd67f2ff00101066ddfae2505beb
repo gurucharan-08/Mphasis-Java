@@ -1,0 +1,48 @@
+package com.mphasis.jpabootapp.webcontroller;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.DeleteMapping;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.ModelAttribute;
+import org.springframework.web.bind.annotation.PostMapping;
+
+import com.mphasis.jpabootapp.DTO.ProductDTO;
+import com.mphasis.jpabootapp.model.ProductModel;
+import com.mphasis.jpabootapp.service.ProductService;
+
+@Controller
+public class ProductPageController {
+	@Autowired
+	private ProductService productService;
+
+	@GetMapping("/homepage")
+	public String homepage() {
+		return "homepage";
+	}
+	@GetMapping("/productlistpage")
+	public String productpage(Model model) {
+		model.addAttribute("products", productService.getAllProduct());
+		return "productlistpage";
+	}
+
+	@GetMapping("/productaddpage")
+	public String productaddpage(Model model) {
+		model.addAttribute("product", new ProductDTO());
+		return "productaddpage";
+	}
+
+	@PostMapping("/addproduct")
+	public String submitForm(@ModelAttribute("product") ProductDTO productDTO,Model model) {
+		productService.Save(new ProductModel(productDTO.getCode(), productDTO.getName(), productDTO.getPrice()));
+		return productpage(model);
+	}
+	
+	@DeleteMapping("/delproduct")
+	public String  deleteProduct(@ModelAttribute("product") Model model,String code) {
+	//submitForm(@ModelAttribute("product") ProductDTO productDTO,Model model) {
+		productService.Delete(code);
+		return productpage(model);
+	}
+}

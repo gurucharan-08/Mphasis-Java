@@ -1,0 +1,12 @@
+package com.mphasis.myfirstspring.service;
+
+import org.springframework.stereotype.Repository;
+
+@Repository("movieBookingService")
+public class MovieBookingService {
+ private PaymentService paymentService;
+  public void bookTicket(int n) {
+	  paymentService.pay();
+	  System.out.println("Ticket booked..."+n);
+  }
+}

@@ -1,0 +1,5 @@
+package com.mphasis.myfirstspring.model;
+
+public class Product {
+
+}

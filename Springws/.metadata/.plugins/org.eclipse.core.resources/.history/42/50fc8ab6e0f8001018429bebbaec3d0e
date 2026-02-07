@@ -1,0 +1,19 @@
+package com.mphasis.myfirstspring.DAO;
+
+import java.util.List;
+
+import org.springframework.jdbc.core.BeanPropertyRowMapper;
+
+import com.mphasis.myfirstspring.model.Contact;
+
+public class ContactsDAO {
+
+	 @Override
+	    public List<Contact> findAll() {
+	        String sql = "SELECT id, name, email FROM contacts ORDER BY id";
+	        return jdbcTemplate.query(sql, new BeanPropertyRowMapper<>(Contact.class));
+	    }
+
+	
+
+}

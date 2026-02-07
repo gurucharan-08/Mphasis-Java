@@ -1,0 +1,5 @@
+package com.mphasis.myfirsthibernate.customerdao;
+
+public class CustomerDAO {
+
+}

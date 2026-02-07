@@ -1,0 +1,5 @@
+package com.mphasis.jpabootapp.DTO;
+
+public class ProductDTO {
+
+}

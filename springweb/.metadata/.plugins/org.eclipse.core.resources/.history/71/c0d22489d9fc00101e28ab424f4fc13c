@@ -1,0 +1,5 @@
+package com.springrestapp.controller;
+
+public class ProductController {
+
+}

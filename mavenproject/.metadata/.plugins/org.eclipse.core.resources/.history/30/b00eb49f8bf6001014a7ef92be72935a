@@ -1,0 +1,21 @@
+package com.mphasis.myfirsthibernate.main;
+
+import com.mphasis.myfirsthibernate.DAO.StudentDAO;
+import com.mphasis.myfirsthibernate.model.Student;
+
+public class MainStudent {
+	
+	public static void main(String[] args) {
+		
+		StudentDAO studentDAO= new StudentDAO();
+		Student s= studentDAO.findBy("S1");
+		studentDAO.save(s);
+		System.out.println(s.getName());
+		
+	}
+	
+	
+	
+	
+
+}

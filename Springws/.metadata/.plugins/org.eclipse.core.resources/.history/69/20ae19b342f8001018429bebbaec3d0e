@@ -1,0 +1,21 @@
+package com.mphasis.myfirstspring.service;
+
+public class EmailService {
+	private EmailConfig eg;
+
+	public EmailConfig getEmailService() {
+		return eg;
+	}
+
+	public void setEmailService(EmailConfig emailConfig) {
+		this.eg = emailConfig;
+	}
+	
+	
+	public void sendemail() {
+		System.out.println("Email Sent.......");
+	}
+	public EmailService() {
+		
+	}
+}

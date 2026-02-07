@@ -1,0 +1,25 @@
+package com.mphasis.springaopapp.aspect;
+
+import java.time.LocalDateTime;
+
+import org.aspectj.lang.annotation.After;
+import org.aspectj.lang.annotation.Aspect;
+import org.aspectj.lang.annotation.Before;
+import org.springframework.stereotype.Component;
+
+
+@Aspect
+@Component
+public class LogAspect {
+	@Before("execution(* com.mphasis.springaopapp.service.OrderService.placeOrder(..))")
+	
+	public void logBefore() {
+		System.out.println("Log before....."+LocalDateTime.now());
+	}
+	@After("execution(* com.mphasis.springaopapp.service.OrderService.placeOrder(..))")
+	public void logAfter() {
+		System.out.println("Log After....."+LocalDateTime.now());
+	}
+
+
+}

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;com.mphasis.jpabootapp.controller&apos; to &apos;com.mphasis.jpabootapp.restcontroller&apos;&#x0D;&#x0A;- Original project: &apos;jpabootapp&apos;&#x0D;&#x0A;- Original element: &apos;jpabootapp/src/main/java/com.mphasis.jpabootapp.controller&apos;&#x0D;&#x0A;- Renamed element: &apos;jpabootapp/src/main/java/com.mphasis.jpabootapp.restcontroller&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;com.mphasis.jpabootapp.controller&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.mphasis.jpabootapp.controller" name="com.mphasis.jpabootapp.restcontroller" qualified="false" references="true" stamp="1770004708865" textual="false" version="1.0"/>
+</session>

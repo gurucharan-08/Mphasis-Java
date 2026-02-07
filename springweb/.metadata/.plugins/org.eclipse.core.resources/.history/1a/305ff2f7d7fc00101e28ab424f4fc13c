@@ -1,0 +1,5 @@
+package com.springrestapp.service;
+
+public class ProductService {
+
+}

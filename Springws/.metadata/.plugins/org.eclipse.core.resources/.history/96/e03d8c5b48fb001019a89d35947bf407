@@ -1,0 +1,59 @@
+package com.mphasis.springjdbcapp.model;
+
+import java.util.Objects;
+
+public class Contact {
+	
+	private String id;
+	private String name;
+	private String email;
+	
+	@Override
+	public int hashCode() {
+		return Objects.hash(id);
+	}
+	@Override
+	public boolean equals(Object obj) {
+		if (this == obj)
+			return true;
+		if (obj == null)
+			return false;
+		if (getClass() != obj.getClass())
+			return false;
+		Contact other = (Contact) obj;
+		return Objects.equals(id, other.id);
+	}
+	public String getId() {
+		return id;
+	}
+	public void setId(String code) {
+		this.id = code;
+	}
+	public String getName() {
+		return name;
+	}
+	public void setName(String name) {
+		this.name = name;
+	}
+	public String getEmail() {
+		return email;
+	}
+	public void setEmail(String email) {
+		this.email = email;
+	}
+	@Override
+	public String toString() {
+		return "Contact [id=" + id + ", name=" + name + ", email=" + email + "]";
+	}
+	public Contact(String code, String name, String email) {
+		super();
+		this.id = code;
+		this.name = name;
+		this.email = email;
+	}
+	public Contact() {
+		// TODO Auto-generated constructor stub
+	}
+
+
+}

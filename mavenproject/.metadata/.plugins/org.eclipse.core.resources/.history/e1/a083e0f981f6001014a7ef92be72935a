@@ -1,0 +1,57 @@
+package com.mphasis.myfirsthibernate.model;
+
+import java.util.Objects;
+
+import jakarta.persistence.Embeddable;
+
+@Embeddable
+public class Address {
+	private String city;
+	private String pin;
+	private String add;
+public Address() {
+	// TODO Auto-generated constructor stub
+}
+public String getCity() {
+	return city;
+}
+public void setCity(String city) {
+	this.city = city;
+}
+public String getPin() {
+	return pin;
+}
+public void setPin(String pin) {
+	this.pin = pin;
+}
+public String getAdd() {
+	return add;
+}
+public void setAdd(String add) {
+	this.add = add;
+}
+public Address(String city, String pin, String add) {
+	super();
+	this.city = city;
+	this.pin = pin;
+	this.add = add;
+}
+@Override
+public int hashCode() {
+	return Objects.hash(add, city, pin);
+}
+@Override
+public boolean equals(Object obj) {
+	if (this == obj)
+		return true;
+	if (obj == null)
+		return false;
+	if (getClass() != obj.getClass())
+		return false;
+	Address other = (Address) obj;
+	return Objects.equals(add, other.add) && Objects.equals(city, other.city) && Objects.equals(pin, other.pin);
+}
+
+
+
+}

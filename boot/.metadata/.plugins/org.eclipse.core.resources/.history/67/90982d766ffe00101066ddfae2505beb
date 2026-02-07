@@ -1,0 +1,15 @@
+package com.mphasis.jpabootapp.DTO;
+
+import java.io.Serializable;
+
+import jakarta.persistence.Column;
+
+public class ProductDTO  implements Serializable{
+	
+	private String code;
+	private String name;
+	private int price;
+	
+	
+		
+}

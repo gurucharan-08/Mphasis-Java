@@ -1,0 +1,9 @@
+package com.springaopapp.service;
+
+public class Snippet {
+	public void compute() {
+			System.out.println("Computing discount");
+		}
+	
+}
+

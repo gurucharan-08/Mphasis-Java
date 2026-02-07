@@ -1,0 +1,7 @@
+com\mphasis\springaopapp\service\OrderService.class
+com\mphasis\springaopapp\main\MainApp.class
+com\mphasis\springaopapp\service\TaxService.class
+com\mphasis\springaopapp\service\DiscountService.class
+com\mphasis\springaopapp\App.class
+com\mphasis\springaopapp\aspect\LogAspect.class
+com\mphasis\springaopapp\config\SpringConfig.class

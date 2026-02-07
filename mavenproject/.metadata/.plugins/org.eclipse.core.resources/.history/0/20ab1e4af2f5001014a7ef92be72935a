@@ -1,0 +1,64 @@
+package com.mphasis.myfirsthibernate.customerdao;
+
+import org.hibernate.Session;
+import org.hibernate.SessionFactory;
+
+import com.mphasis.myfirsthibernate.costomer.Customer;
+import com.mphasis.myfirsthibernate.model.Product;
+import com.mphasis.myfirsthibernate.util.HibernateUtil;
+
+public class CustomerDAO {
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	public static void saveCustomer(Customer customer) {
+		SessionFactory sf = HibernateUtil.getSessionFactory();
+		Session session= sf.openSession();
+		session.beginTransaction();
+		
+		//Product p=new Product("P2","keyboard",1200);
+		session.persist(customer);
+		session.getTransaction().commit();
+		System.out.println(customer.getCustomerId()+" Records saved...");
+		HibernateUtil.shutdown();
+		
+	}
+	
+	public static void findCustomerById(Long id) {
+		SessionFactory sf = HibernateUtil.getSessionFactory();
+		Session session= sf.openSession();
+		session.beginTransaction();
+		Customer c= session.find(Customer.class,id);
+		System.out.println(c.toString(id));
+		session.getTransaction().commit();
+		
+		HibernateUtil.shutdown();
+
+}
+	
+	
+	
+	public static void update(Long id, String newPhone) {
+		SessionFactory sf = HibernateUtil.getSessionFactory();
+		Session session= sf.openSession();
+		session.beginTransaction();
+		Product p= session.find(Product.class,"P2");
+		p.setPrice(2025);
+		session.persist(p);
+		session.getTransaction().commit();
+		System.out.println(p.getCode()+"Records Updated...."+p.getPrice());
+		HibernateUtil.shutdown();
+		
+	}
+}
